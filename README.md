@@ -1,2 +1,5 @@
-# Baby-Care-Market-Intelligence-Manufacturer-Performance-Analysis
-An end-to-end Excel business intelligence solution analyzing baby care products and manufacturers
+# Baby-Care-Market-Analysis
+End-to-end Excel and Power Query business intelligence solution for FMCG market analysis, manufacturer performance, market segmentation, interactive reporting and executive decision support.
+Repository topics
+excelpower-querydata-analyticsbusiness-intelligenceetldata-cleaningpivot-tablesfmcgmarket-analysisdashboardstatistical-analysisdata-visualizationportfolio-project
+Create GitHub repository
