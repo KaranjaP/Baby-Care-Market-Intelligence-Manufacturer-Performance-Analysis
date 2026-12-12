@@ -1,92 +1,120 @@
 # Baby Care Market Intelligence & Manufacturer Performance Analysis
 
-**An end-to-end market intelligence and business performance analysis solution using Microsoft Excel and Power Query.**
+**An end-to-end market intelligence and commercial performance analysis built with Microsoft Excel and Power Query.**
 
-## Skills
+`Microsoft Excel` `Power Query` `ETL` `Data Cleaning` `Pivot Tables` `GETPIVOTDATA` `Dynamic Arrays` `Business Intelligence` `Statistical Analysis` `Data Visualization` `Dashboarding` `Market Analysis`
 
-`Microsoft Excel` `Power Query` `ETL` `Data Cleaning` `Data Transformation` `Pivot Tables` `Dynamic Arrays` `Business Intelligence` `Statistical Analysis` `Data Visualization` `Dashboarding` `Market Analysis`
-
-## Project Type
-
-Personal Learning / Portfolio Project — Extended Coursework
-
-## Executive Summary Dashboard
+**Project type:** Personal learning / portfolio project, extended from a coursework assignment.
 
 ![Executive Summary Dashboard](images/executive_summary.png)
 
+---
+
+## Contents
+
+- [Key Findings](#key-findings)
+- [Project Overview](#project-overview)
+- [Data](#data)
+- [Tools and Technologies](#tools-and-technologies)
+- [Project Architecture](#project-architecture)
+- [Data Preparation and Validation](#data-preparation-and-validation)
+- [Interactive Performance Report](#interactive-performance-report)
+- [Business Analysis](#business-analysis)
+- [Key Challenges and Solutions](#key-challenges-and-solutions)
+- [Recommendations](#recommendations)
+- [Limitations](#limitations)
+- [What I Learned](#what-i-learned)
+- [How to Use the Workbook](#how-to-use-the-workbook)
+- [Repository Structure](#repository-structure)
+- [Acknowledgements](#acknowledgements)
+
+---
+
+## Key Findings
+
+Comparison of full-year 2022 and 2023 across 502 product records and 98 manufacturers.
+
+| # | Finding | Evidence |
+| - | ------- | -------- |
+| 1 | Market revenue grew faster than volume, so price (and mix) drove most of the growth. | Revenue +3.24%, volume +1.02%, average price +2.20%. The price effect accounts for 67.79% of the $384,689 revenue increase. |
+| 2 | Alcohol Free is the standout product segment. | +21.16% revenue growth, +$481,745 in additional revenue, which exceeds the whole market's net growth of $384,689. |
+| 3 | The largest market is stable, but growth came from elsewhere. | VigaLife holds 26.86% of 2023 volume. Proctor & Wager added the most revenue (+$283,164). |
+| 4 | Concentration is easing. | The top five manufacturers' combined volume share fell from 62.40% to 58.22% (each year's own top five). Revenue CR5 in 2023 was 60.25%. |
+| 5 | One brand depends heavily on one package size. | FRESHMAKER earns 89.94% of its revenue from size 120, which accounts for 80.92% of the brand's revenue decline. |
+| 6 | The price-volume relationship is fragile. | Correlation is -0.3715 across 33 manufacturers, but weakens to -0.1830 when one outlier (ErusHealth Products) is removed. |
+
+---
+
 ## Project Overview
 
-This project analyzes the performance of manufacturers, brands and product segments within the baby care FMCG market.
+This project analyzes the performance of manufacturers, brands and product segments within a baby care FMCG market dataset.
 
-The objective was to transform hierarchical sales data into a structured analytical dataset, develop an interactive manufacturer performance report, investigate commercial performance and communicate actionable business insights through an executive dashboard.
+The objective was to transform hierarchical sales data into a structured analytical dataset, build an interactive manufacturer performance report, investigate commercial performance, and communicate recommendations through an executive dashboard.
 
-The project extends beyond conventional Excel Pivot Table analysis by incorporating repeatable Power Query transformations, dynamic array formulas, revenue growth decomposition, competitive positioning, product concentration analysis and statistical evaluation of price-volume relationships.
+The project goes beyond a conventional Pivot Table exercise by adding repeatable Power Query transformations, dynamic array formulas, revenue growth decomposition, market concentration analysis, package-size dependency analysis, and a statistical test of the price-volume relationship.
 
-## Tools and Technologies
+### Business Scenario
 
-| Tool                    | Techniques and Features                                                              |
-| ----------------------- | ------------------------------------------------------------------------------------ |
-| Microsoft Excel         | Structured Tables, Data Validation, Conditional Formatting                           |
-| Power Query             | Conditional Columns, Fill Down, Data Type Conversion, Text Transformation, Filtering |
-| Excel Pivot Tables      | Grouped Aggregation, Slicers, Filter Context                                         |
-| Excel Functions         | SUMIF, SUMIFS, COUNTIFS, GETPIVOTDATA, IF, IFERROR, XLOOKUP                          |
-| Dynamic Array Functions | UNIQUE, SORT, FILTER, SORTBY, HSTACK, CHOOSECOLS, LET, TAKE                          |
-| Statistical Analysis    | CORREL, R-squared, Linear Trendlines, Outlier Sensitivity                            |
-| Data Visualization      | KPI Cards, Bar Charts, Scatter Plots, Executive Dashboard                            |
+Management wants to understand how manufacturers, brands, product attributes, package types and package sizes contribute to commercial performance. The raw data mixes manufacturer-level totals, brand-level totals and individual product records, which makes direct analysis unreliable without preprocessing.
 
-## Data Source
+The solution needed to:
 
-The dataset was supplied as part of a Baby Care Product Analysis coursework project involving FMCG sales performance.
-
-| Dataset Characteristic         | Description              |
-| ------------------------------ | ------------------------ |
-| Original records               | 818 hierarchical records |
-| Original product-level records | 551                      |
-| Cleaned product records        | 502                      |
-| Manufacturers                  | 98                       |
-| Distinct brand names           | 138                      |
-| Product attribute categories   | 6                        |
-| Reporting periods              | 2022, 2023 and YTD 2024  |
-| Revenue measurement            | Thousands of US dollars  |
-| Volume measurement             | Thousands of units       |
-| Final analytical columns       | 12                       |
-
-The primary year-on-year analysis focuses on 2022 and 2023. YTD 2024 data is retained in the interactive report but excluded from direct full-year growth comparisons.
-
-## Business Scenario
-
-Management requires a comprehensive view of performance within the baby care market to understand how manufacturers, brands, product attributes, package types and package sizes contribute to overall commercial performance.
-
-The original data contains a mixture of manufacturer-level aggregates, brand-level aggregates and individual product records, making direct analysis unreliable without preprocessing.
-
-The business requires an analytical solution that can:
-
-- Monitor revenue, sales volume and average selling prices.
+- Monitor revenue, sales volume and average selling price.
 - Identify high-performing manufacturers and emerging competitors.
 - Evaluate product segment growth and market opportunities.
 - Investigate market share and competitive concentration.
 - Assess brand dependency on individual package sizes.
-- Examine the relationship between average selling prices and sales volumes.
+- Examine the relationship between average selling price and sales volume.
 - Communicate findings and recommendations through an executive dashboard.
 
-## Project Summary
+---
 
-Developed a multi-layer Excel business intelligence solution that transforms hierarchical source data into an analysis-ready dataset using Power Query.
+## Data
 
-Built an interactive manufacturer performance report supported by Pivot Tables, GETPIVOTDATA and four slicers. Extended the analysis through six structured business investigations and consolidated the most commercially significant findings into an executive summary dashboard.
+The dataset was supplied as part of a Baby Care Product Analysis coursework project. The manufacturer names appear to be anonymized or fictional, so the results should not be read as statements about real companies.
 
-The solution emphasizes reproducibility, dynamic calculations, data validation and evidence-based business recommendations.
+| Characteristic | Description |
+| -------------- | ----------- |
+| Source records | 818 (551 product items, 160 brand rows, 107 manufacturer rows) |
+| Cleaned product records | 502 |
+| Manufacturers in cleaned data | 98 |
+| Distinct brand names | 138 |
+| Reporting periods | 2022, 2023 and YTD 2024 |
+| Revenue unit | Thousands of US dollars |
+| Volume unit | Thousands of units |
+| Final analytical columns | 12 |
+| Package types | BAGS (500 records), BOX (2 records) |
+
+**Product category and units.** The source does not state the product category or define a "unit". The product descriptions (for example `W 120 BAG`) suggest packs of baby wipes, so average price (about $0.026 per unit) is revenue divided by volume and should be read as a price per counted unit.
+
+**Period comparison.** The year-on-year analysis compares full-year 2022 and 2023. YTD 2024 is kept in the interactive report but is excluded from full-year growth comparisons.
+
+---
+
+## Tools and Technologies
+
+| Tool | Techniques and Features |
+| ---- | ----------------------- |
+| Microsoft Excel | Structured Tables, Data Validation, Conditional Formatting, Named Ranges |
+| Power Query | Conditional Columns, Fill Down, Data Type Conversion, Text Transformation, Filtering |
+| Pivot Tables | Grouped Aggregation, Slicers, Filter Context |
+| Excel Functions | SUMIF, SUMIFS, COUNTIF, COUNTIFS, GETPIVOTDATA, IF, IFERROR, LARGE, CORREL, TEXT |
+| Dynamic Array Functions | UNIQUE, SORT, SORTBY, FILTER, LET, HSTACK, CHOOSECOLS, TAKE |
+| Statistical Analysis | Pearson correlation, R-squared, outlier sensitivity testing, quadrant analysis |
+| Data Visualization | KPI cards, bar charts, scatter plot, executive dashboard |
+
+---
 
 ## Project Architecture
 
 ```text
-Original Hierarchical Data
+Original Hierarchical Data (PQ_Source)
           |
           v
 Power Query Transformation
           |
           v
-Cleaned Analytical Dataset
+Cleaned Analytical Dataset (Cleaned_Data)
           |
           +-----------------------+
           |                       |
@@ -94,7 +122,7 @@ Cleaned Analytical Dataset
       Pivot Tables          Business Analysis
           |                       |
           v                       |
-  Interactive Report             |
+  Interactive Report              |
           |                       |
           +-----------+-----------+
                       |
@@ -102,333 +130,289 @@ Cleaned Analytical Dataset
               Executive Summary
 ```
 
-## Workbook Structure
+| Worksheet | Purpose |
+| --------- | ------- |
+| Executive_Summary | Executive dashboard, KPIs, charts and strategic recommendations |
+| Performance_Report | Interactive manufacturer performance report |
+| Business_Analysis | Six detailed analytical investigations |
+| Pivot_Data | Supporting data aggregation |
+| Cleaned_Data | Transformed product-level analytical dataset |
+| PQ_Source | Original hierarchical source data |
 
-| Worksheet          | Purpose                                                         |
-| ------------------ | --------------------------------------------------------------- |
-| Executive_Summary  | Executive dashboard, KPIs, charts and strategic recommendations |
-| Performance_Report | Interactive manufacturer performance report                     |
-| Business_Analysis  | Six detailed analytical investigations                          |
-| Pivot_Data         | Supporting data aggregation                                     |
-| Cleaned_Data       | Transformed product-level analytical dataset                    |
-| PQ_Source          | Original hierarchical source data                               |
+The source, transformation, aggregation, analysis and presentation layers are kept on separate sheets to make the workbook easier to maintain and audit.
 
-The workbook separates the source, transformation, aggregation, analytical and presentation layers to improve maintainability and transparency.
+---
 
-## Data Preparation and Transformation
+## Data Preparation and Validation
 
-Power Query was used to create a repeatable data preparation process.
+### Transformation steps
 
-The main transformations included:
+Power Query was used to create a repeatable preparation process:
 
-1. Standardizing multi-row headers into a single header structure.
-2. Identifying manufacturer, brand and individual product records.
-3. Creating manufacturer and brand columns using conditional logic.
-4. Propagating hierarchical information using Fill Down.
-5. Removing manufacturer-level and brand-level aggregate records.
-6. Removing 49 product records with completely missing sales metrics.
-7. Standardizing text values and removing unnecessary whitespace.
-8. Assigning appropriate data types.
-9. Checking for duplicate records and missing descriptive fields.
-10. Producing a structured analytical dataset containing 502 product records.
+1. Standardized multi-row headers into a single header row.
+2. Identified manufacturer, brand and product (item) records using the `Record Type` column.
+3. Created Manufacturer and Brand columns with conditional logic.
+4. Propagated hierarchy values down to each product using Fill Down.
+5. Removed manufacturer-level and brand-level aggregate records.
+6. Removed 49 product records in which all six sales metrics were missing.
+7. Trimmed and standardized text values.
+8. Assigned data types.
+9. Checked for duplicate records and missing descriptive fields.
+10. Produced a 12-column dataset of 502 product records.
 
-Partially missing sales observations were retained to avoid removing products with valid performance data in other reporting periods.
+Products with partially missing sales data were kept, so valid observations in other periods were not lost.
+
+### Record reconciliation
+
+| Step | Records |
+| ---- | ------: |
+| Source records | 818 |
+| of which product items | 551 |
+| Items removed (all sales metrics missing) | -49 |
+| **Cleaned product records** | **502** |
+| Manufacturers in source / in cleaned data | 107 / 98 |
+
+The nine manufacturers that disappear had no usable product records.
+
+### Validation checks
+
+- **Totals reconcile.** The cleaned dataset sums to the source's manufacturer-level totals (for example 2022 revenue of 11,880 and 2022 volume of 470,248, both in thousands), which confirms that no aggregate rows were double-counted.
+- **Brand-level rows were not used for totals.** The source contains a brand-tagged row with no manufacturer (`FreshClean`) whose values exceed the entire market's total. It is a brand-level aggregate outside the manufacturer hierarchy, so it is excluded from the product-level dataset.
+- **Non-additive metrics were recalculated.** Prices, growth rates and shares are rebuilt from summed numerators and denominators rather than averaged.
+- **Known data exception.** One product has a recorded 2022 volume but no 2022 revenue.
+
+### Treatment of missing values
+
+Blank sales values are treated as no recorded sales when totals are calculated. The source does not say whether a blank means "not sold" or "not reported". This matters most for manufacturers that appear for the first time in 2023, whose growth rates are therefore very large or undefined (see Section B).
+
+---
 
 ## Interactive Performance Report
 
 ![Interactive Performance Report](images/performance_report.png)
 
-The manufacturer performance report provides revenue, volume and weighted average selling prices for 2022, 2023 and YTD 2024.
+The manufacturer performance report shows revenue, volume and weighted average selling price for 2022, 2023 and YTD 2024, together with year-on-year growth for each. Four slicers filter the report by:
 
-The report also calculates year-on-year growth for revenue, volume and average selling price.
-
-Four slicers allow users to explore performance by:
-
-- Package Type
+- Package Type (note: 500 of 502 records are BAGS, so this slicer has limited effect)
 - Package Size
 - Product Attributes
 - Brand
 
-GETPIVOTDATA retrieves aggregated values according to manufacturer identity rather than worksheet position, allowing the report to respond to changing Pivot Table filter contexts.
+`GETPIVOTDATA` retrieves values by manufacturer name rather than cell position, so the report stays correct as Pivot Table filters change. `IFERROR` logic hides reference errors for manufacturers that a filter excludes.
 
-Error-handling logic prevents excluded manufacturers from displaying unnecessary reference errors.
+---
 
 ## Business Analysis
 
 ### A. Overall Market Performance
 
-Evaluated market-wide revenue, volume and average selling price growth between 2022 and 2023.
+| Metric | 2022 | 2023 | YoY Growth |
+| ------ | ---: | ---: | ---------: |
+| Revenue | $11.88M | $12.26M | +3.24% |
+| Sales volume | 470.25M | 475.05M | +1.02% |
+| Average selling price | $0.02526 | $0.02582 | +2.20% |
 
-| Metric                |     2022 |     2023 | YoY Growth |
-| --------------------- | -------: | -------: | ---------: |
-| Revenue               |  $11.88M |  $12.26M |     +3.24% |
-| Sales Volume          |  470.25M |  475.05M |     +1.02% |
-| Average Selling Price | $0.02526 | $0.02582 |     +2.20% |
+Revenue growth was decomposed into volume, price and interaction effects:
 
-Revenue growth decomposition identified the following contributions to incremental revenue:
+| Growth Driver | Revenue Impact | Contribution |
+| ------------- | -------------: | -----------: |
+| Volume effect | $121,237 | 31.52% |
+| Average price effect | $260,790 | 67.79% |
+| Interaction effect | $2,661 | 0.69% |
+| **Total revenue growth** | **$384,689** | **100.00%** |
 
-| Growth Driver        | Revenue Impact | Contribution |
-| -------------------- | -------------: | -----------: |
-| Volume effect        |       $121,237 |       31.52% |
-| Average price effect |       $260,790 |       67.79% |
-| Interaction effect   |         $2,661 |        0.69% |
-| Total revenue growth |       $384,689 |      100.00% |
-
-The average price effect accounted for the majority of incremental market revenue, although this may include changes in product mix.
+The price effect explains most of the growth, but average price is a blend of price and product mix, so it should not be read as like-for-like price increases.
 
 ### B. Manufacturer Growth Analysis
 
-Developed dynamic manufacturer rankings using a configurable minimum 2022 sales volume threshold of one million units.
+Rankings use a configurable minimum 2022 sales volume of one million units, which leaves **33 eligible manufacturers**. The threshold keeps tiny bases from dominating the rankings, but it also excludes manufacturers with no 2022 sales.
 
-The threshold identified 33 eligible manufacturers.
+**Top manufacturers by relative revenue growth (eligible manufacturers):**
 
-**Top manufacturers by relative revenue growth:**
+| Manufacturer | Revenue Growth | 2022 Revenue Base |
+| ------------ | -------------: | ----------------: |
+| ErusHealth Products | +761.86% | $28,101 |
+| MoreBeauty | +212.30% | $27,205 |
+| Voyage Turkey | +87.14% | $131,491 |
 
-| Manufacturer        | Revenue Growth |
-| ------------------- | -------------: |
-| ErusHealth Products |       +761.86% |
-| MoreBeauty          |       +212.30% |
-| Voyage Turkey       |        +87.14% |
+**Top manufacturers by absolute revenue growth (eligible manufacturers):**
 
-**Top manufacturers by absolute revenue growth:**
+| Manufacturer | Additional Revenue |
+| ------------ | -----------------: |
+| Proctor & Wager | $283,164 |
+| ErusHealth Products | $214,093 |
+| Voyage Turkey | $114,581 |
 
-| Manufacturer        | Additional Revenue |
-| ------------------- | -----------------: |
-| Proctor & Wager     |           $283,164 |
-| ErusHealth Products |           $214,093 |
-| Voyage Turkey       |           $114,581 |
+**New entrants.** 18 manufacturers have no 2022 sales, and they sit outside the eligible set. The largest is Esburg Health, which recorded $170,665 of revenue in 2023 from a zero base. Across all manufacturers it would rank third for absolute revenue growth, ahead of Voyage Turkey.
 
-The analysis demonstrates that the fastest-growing manufacturer is not necessarily the largest contributor to incremental market revenue.
+The fastest-growing manufacturers are not the largest contributors to incremental market revenue, and the very high percentages come from small starting bases.
 
 ### C. Product Attribute Performance
 
-Segmented the market by product attributes to evaluate revenue growth, volume growth, average prices, market share and contribution to overall growth.
+| Product Attribute | Revenue Growth | Revenue Change |
+| ----------------- | -------------: | -------------: |
+| Alcohol Free | +21.16% | +$481,745 |
+| Sensitive | +13.77% | +$188,784 |
+| PH Balanced | -1.67% | -$102,231 |
+| Without Extra Protection/Care | -6.03% | -$118,787 |
+| Hypoallergenic | -38.24% | -$35,869 |
+| Alcohol Free & Hypoallergenic | -44.99% | -$28,955 |
 
-| Product Attribute             | Revenue Growth |
-| ----------------------------- | -------------: |
-| Alcohol Free                  |        +21.16% |
-| Sensitive                     |        +13.77% |
-| PH Balanced                   |         -1.67% |
-| Without Extra Protection/Care |         -6.03% |
-| Hypoallergenic                |        -38.24% |
-| Alcohol Free & Hypoallergenic |        -44.99% |
+Alcohol Free and Sensitive were the only segments to grow. Alcohol Free's gain alone exceeds the market's total net growth, which means other segments were shrinking in aggregate.
 
-Alcohol Free products generated approximately $481,745 in additional revenue, exceeding the market's total net revenue growth.
-
-PH Balanced remained the largest product segment, accounting for approximately 48.94% of 2023 revenue despite declining sales volumes.
+PH Balanced remains the largest segment (48.94% of 2023 revenue), even though its volume fell 6.53%.
 
 ### D. Market Leadership and Market Share
 
-Analyzed manufacturer revenue and volume market shares, percentage-point changes and market concentration.
+| Manufacturer | 2022 Volume Share | 2023 Volume Share | 2023 Revenue Share |
+| ------------ | ----------------: | ----------------: | -----------------: |
+| VigaLife | 26.79% | 26.86% | 27.95% |
+| Proctor & Wager | 9.78% | 11.33% | 17.14% |
+| Fulya Beauty | 12.21% | 9.38% | 6.71% |
+| SepaTextiles | 7.68% | 6.09% | 4.32% |
+| Intelligent Initiative | 4.93% | 4.56% | 4.14% |
 
-**Top five manufacturers by 2023 volume market share:**
-
-| Manufacturer           | Volume Market Share |
-| ---------------------- | ------------------: |
-| VigaLife               |              26.86% |
-| Proctor & Wager        |              11.33% |
-| Fulya Beauty           |               9.38% |
-| SepaTextiles           |               6.09% |
-| Intelligent Initiative |               4.56% |
-
-The analysis also incorporated CR3 and CR5 concentration ratios.
-
-The five largest manufacturers accounted for 60.25% of market revenue in 2023, while their combined volume share declined from 62.40% in 2022 to 58.22% in 2023.
-
-This indicates that manufacturers outside the top five collectively gained a greater proportion of sales volume.
+- **Concentration.** The top five manufacturers by 2023 volume hold 60.25% of 2023 revenue. Revenue CR3 is 51.80%.
+- **Volume CR5 decline.** Taking each year's own top five, combined volume share fell from 62.40% (2022) to 58.22% (2023). Tracking the same five manufacturers instead, it fell from 61.39% to 58.22%. Either way, manufacturers outside the top five gained volume share.
+- **Pricing position.** Proctor & Wager's revenue share (17.14%) is well above its volume share (11.33%), while Fulya Beauty shows the reverse. This suggests different price positioning across the leaders.
 
 ### E. Brand and Package Size Performance
 
-Developed a dynamic brand selector to investigate package-size performance using multidimensional aggregation.
+A dynamic brand selector investigates package-size performance. FRESHMAKER (a single-manufacturer brand) is the featured case.
 
-FRESHMAKER was selected as the primary business case.
+| Metric | Result |
+| ------ | -----: |
+| Revenue growth | -21.37% |
+| Volume growth | -26.62% |
+| Leading package size | 120 |
+| Leading package revenue share (2023) | 89.94% |
+| Total revenue decline | $95,631 |
+| Share of decline from package size 120 | 80.92% |
 
-| Metric                        |  Result |
-| ----------------------------- | ------: |
-| Revenue growth                | -21.37% |
-| Volume growth                 | -26.62% |
-| Leading package size          |     120 |
-| Leading package revenue share |  89.94% |
-| Total revenue decline         | $95,631 |
+FRESHMAKER illustrates the difference between having several products and having a diversified revenue base: nearly all its revenue and nearly all its decline sit in one package size.
 
-Package size 120 accounted for approximately 80.92% of the brand's net annual revenue decline.
-
-The findings highlight the difference between having multiple products and having a diversified revenue portfolio.
+Six brand names are shared by more than one manufacturer, so selecting one of those names combines records from both.
 
 ### F. Price-Volume Relationship
 
-Investigated whether changes in average selling prices were associated with changes in sales volume across 33 eligible manufacturers.
-
 ![Price-Volume Relationship](images/price_volume_analysis.png)
 
-| Statistical Metric                                |  Result |
-| ------------------------------------------------- | ------: |
-| Pearson correlation                               | -0.3715 |
-| R-squared                                         |  13.80% |
-| Correlation excluding ErusHealth Products         | -0.1830 |
-| R-squared excluding ErusHealth Products           |   3.35% |
-| Manufacturers with inverse price-volume movements |  66.67% |
+Across the 33 eligible manufacturers:
 
-The negative linear relationship weakened considerably when an influential manufacturer was excluded.
+| Statistical Metric | Result |
+| ------------------ | -----: |
+| Pearson correlation | -0.3715 |
+| R-squared | 13.80% |
+| Correlation excluding ErusHealth Products | -0.1830 |
+| R-squared excluding ErusHealth Products | 3.35% |
+| Manufacturers with inverse price-volume movement | 66.67% |
 
-Snowball Cologne recorded the largest average price reduction of approximately 18.78%, yet its sales volume declined by 29.16%.
+The moderate negative correlation weakens sharply when one manufacturer is removed. ErusHealth Products cut its average price by about 19% while volume rose about 960%, which is enough to drive the overall result.
 
-The analysis demonstrates why a general price reduction strategy cannot be justified solely by an observed negative correlation.
+Snowball Cologne also cut its average price (-18.78%), yet its volume fell 29.16%, so lower prices did not lift sales there. A general price-cut strategy cannot be justified from this correlation alone.
+
+---
 
 ## Key Challenges and Solutions
 
-### 1. Hierarchical Source Data
+| Challenge | Solution |
+| --------- | -------- |
+| **Hierarchical source data.** Manufacturer and brand details sat in separate aggregate rows. | Conditional columns and Fill Down in Power Query attached them to each product before the aggregate rows were removed. |
+| **Double-counting risk.** Manufacturer totals, brand totals and product rows coexisted. | Kept only product-level records and reconciled the result to the manufacturer totals. |
+| **Missing and inconsistent sales data.** | Removed records with all six metrics missing, kept partially populated records, and documented the exceptions. |
+| **Dynamic report references.** Cell references broke when Pivot Table filters changed. | Used GETPIVOTDATA with manufacturer-driven references and error handling. |
+| **Non-additive metrics.** Average prices, growth rates and shares cannot be summed. | Rebuilt each ratio from aggregated numerators and denominators. |
+| **Static ranking tables.** Fixed ranges need manual upkeep when criteria change. | Combined LET, HSTACK, FILTER, SORTBY, CHOOSECOLS and TAKE for configurable rankings. |
+| **Spill range obstructions.** Brands have different numbers of package sizes. | Reserved extra worksheet space for dynamic arrays to expand. |
+| **Outlier influence.** One manufacturer's growth distorted the price-volume result. | Ran the correlation with and without the outlier and added quadrant analysis. |
 
-**Challenge:** Manufacturer and brand information was stored in separate aggregate rows rather than attached to individual products.
+---
 
-**Solution:** Created conditional columns in Power Query and used Fill Down to propagate manufacturer and brand information before removing aggregate records.
+## Recommendations
 
-### 2. Potential Double-Counting
+These are areas for further investigation, not demonstrated outcomes of implemented actions.
 
-**Challenge:** The source contained manufacturer totals, brand totals and individual product sales within the same dataset.
+1. **Product growth.** Investigate demand, distribution and expansion opportunities in Alcohol Free and Sensitive, the only growing segments, while protecting the large PH Balanced category.
+2. **Competitive positioning.** Monitor established leaders such as VigaLife and Proctor & Wager alongside fast-growing and new entrants such as ErusHealth Products and Esburg Health, and identify what is driving their gains.
+3. **Portfolio concentration.** Investigate the decline in FRESHMAKER's package size 120 and explore ways to diversify its revenue.
+4. **Pricing.** Avoid uniform price reductions until product-level pricing, demand, promotion and profitability data have been analyzed.
 
-**Solution:** Retained only product-level records after mapping the necessary descriptive information, preventing duplicate aggregation.
+---
 
-### 3. Missing and Inconsistent Sales Data
+## Limitations
 
-**Challenge:** Some products contained completely missing sales metrics, while others had valid observations in only certain reporting periods.
+- Only two comparable full-year periods are available.
+- YTD 2024 cannot be compared directly with full-year 2023.
+- Changes in average price reflect product mix as well as price changes.
+- Cost, profitability, distribution and promotional data are not available.
+- Correlation does not establish causation or price elasticity.
+- Market shares describe the supplied dataset, not necessarily the whole industry.
+- Blank sales values are treated as no recorded sales, and the source does not say whether blanks mean "not sold" or "not reported".
+- Manufacturers with no 2022 sales fall outside the volume-threshold rankings.
+- The very high growth rates for small manufacturers reflect small starting bases.
+- Some brand names are shared across manufacturers, so selecting them combines records.
+- One product has 2022 volume but no 2022 revenue.
+- The product category and unit definition are inferred from product descriptions.
 
-**Solution:** Removed records with all six sales metrics missing while preserving partially populated records. Documented the remaining financial-data exception.
-
-### 4. Dynamic Report References
-
-**Challenge:** Traditional cell references could retrieve incorrect manufacturer values when Pivot Table filters changed.
-
-**Solution:** Implemented GETPIVOTDATA with dynamic manufacturer references and appropriate error handling.
-
-### 5. Non-Additive Business Metrics
-
-**Challenge:** Average selling prices, growth rates and market shares cannot be meaningfully aggregated by simple summation.
-
-**Solution:** Recalculated ratios using the appropriate aggregated numerators and denominators and reconciled results against source-data totals.
-
-### 6. Dynamic Analytical Tables
-
-**Challenge:** Static manufacturer rankings and fixed analytical ranges require manual maintenance when business criteria change.
-
-**Solution:** Combined LET, HSTACK, FILTER, SORTBY, CHOOSECOLS and TAKE to develop dynamic rankings and configurable analytical tables.
-
-### 7. Dynamic Spill Range Management
-
-**Challenge:** Brands contain different numbers of package sizes, creating potential spill-range obstructions.
-
-**Solution:** Reserved additional worksheet space for dynamic arrays to expand.
-
-### 8. Statistical Interpretation and Outliers
-
-**Challenge:** Exceptional manufacturer growth could disproportionately influence the observed price-volume relationship.
-
-**Solution:** Applied correlation analysis, scatter plots, quadrant analysis and outlier sensitivity testing to evaluate the robustness of the findings.
-
-## Business Impact and Recommendations
-
-The analysis identifies several areas for further management investigation.
-
-### Product Growth Opportunities
-
-Alcohol Free and Sensitive products were the only product attribute segments to record positive revenue growth.
-
-**Recommendation:** Investigate demand, distribution and expansion opportunities within these segments while protecting the established PH Balanced product category.
-
-### Competitive Positioning
-
-VigaLife maintained market leadership, while emerging manufacturers such as ErusHealth Products achieved exceptional growth.
-
-**Recommendation:** Monitor established competitors alongside rapidly growing manufacturers and investigate the commercial factors supporting their performance.
-
-### Product Portfolio Concentration
-
-FRESHMAKER generated approximately 90% of its revenue from package size 120.
-
-**Recommendation:** Investigate the declining sales of its leading package size and evaluate opportunities to diversify revenue across the product portfolio.
-
-### Pricing Strategy
-
-The observed price-volume relationship was sensitive to influential observations.
-
-**Recommendation:** Avoid uniform price reductions without further product-level pricing, demand, promotional and profitability analysis.
-
-These recommendations represent evidence-based opportunities for investigation rather than demonstrated outcomes from implemented business interventions.
-
-## Analytical Limitations
-
-- The dataset contains only two comparable full-year reporting periods.
-- YTD 2024 cannot be directly compared with full-year 2023.
-- Changes in average selling price may reflect changes in product mix rather than individual product price changes.
-- Cost, profitability, distribution and promotional data are unavailable.
-- Correlation does not establish causation or causal price elasticity.
-- Market shares represent the market covered by the supplied dataset, not necessarily the entire FMCG industry.
-- Some brand names are shared across manufacturers; selecting these names aggregates their associated records.
-- One product contains recorded 2022 sales volume without a corresponding recorded revenue value.
+---
 
 ## What I Learned
 
-### Technical Skills
+**Technical**
 
-- Building repeatable data transformation workflows using Power Query.
-- Converting hierarchical source data into a flat analytical structure.
-- Designing filter-responsive reports using Pivot Tables and GETPIVOTDATA.
-- Developing dynamic analytical tables using modern Excel array functions.
-- Correctly aggregating non-additive business metrics.
-- Performing statistical analysis using correlation and sensitivity testing.
-- Designing executive dashboards that communicate commercially relevant insights.
+- Building repeatable transformation workflows in Power Query.
+- Flattening hierarchical data into an analysis-ready table.
+- Designing filter-responsive reports with Pivot Tables and GETPIVOTDATA.
+- Building dynamic analytical tables with modern Excel array functions.
+- Aggregating non-additive metrics correctly.
+- Testing the robustness of a statistical result against outliers.
 
-### Analytical and Business Skills
+**Analytical**
 
-- Translating stakeholder requirements into measurable business questions.
+- Turning stakeholder needs into measurable business questions.
 - Distinguishing relative growth from absolute financial impact.
-- Evaluating market share, competitive positioning and product concentration.
-- Recognizing the limitations of descriptive statistical analysis.
-- Reconciling analytical results against source data.
-- Identifying calculation errors that do not generate visible Excel errors.
-- Communicating findings and recommendations while acknowledging uncertainty.
+- Reading market share and concentration in context.
+- Reconciling results to source totals, and catching errors that never produce a visible Excel error.
+- Communicating findings with their limits stated.
 
-## Why It Matters
-
-This project demonstrates my ability to manage the complete data analytics lifecycle, from raw data preparation and transformation to business analysis, interactive reporting and executive-level communication.
-
-It reflects practical competencies relevant to data analyst, business intelligence and commercial analytics roles.
-
-The emphasis is not only on producing a dashboard but also on developing reliable analytical logic, validating results, investigating business performance and communicating evidence-based recommendations.
+---
 
 ## How to Use the Workbook
 
-1. Open the Excel workbook using a recent version of Microsoft 365.
-2. Begin with the Executive_Summary worksheet for an overview of market performance.
-3. Navigate to Performance_Report to explore manufacturers using the available slicers.
-4. Use Business_Analysis to investigate detailed findings, manufacturer rankings and brand performance.
-5. Review Cleaned_Data and PQ_Source to understand the data preparation process.
-6. Use Data → Refresh All when refreshing the underlying data and reports, subject to source availability.
+1. Open `Baby_Care_Market_Analysis.xlsx` in a recent version of Microsoft 365 (dynamic array functions are required).
+2. Start with **Executive_Summary** for an overview.
+3. Use **Performance_Report** and its slicers to explore manufacturers.
+4. Use **Business_Analysis** for detailed findings, rankings and the brand selector. The minimum-volume threshold is configurable.
+5. Review **Cleaned_Data** and **PQ_Source** to follow the data preparation.
+6. Use **Data > Refresh All** to refresh the Power Query output and Pivot Tables.
 
-Microsoft 365 is recommended because the workbook uses modern dynamic array functions.
+---
 
 ## Repository Structure
 
 ```text
-Baby-Care-Market-Analysis/
+Baby-Care-Market-Intelligence-Manufacturer-Performance-Analysis/
 ├── README.md
 ├── Baby_Care_Market_Analysis.xlsx
 ├── images/
 │   ├── executive_summary.png
 │   ├── performance_report.png
 │   └── price_volume_analysis.png
-└── documentation/
-    ├── data_dictionary.md
-    └── methodology.md
+├── documentation/
+│   ├── data_dictionary.md
+│   └── methodology.md
+├── powerquery/
+│   └── clean_data.pq
+└── data/
+    └── cleaned_data.csv
 ```
 
-## Project Links
+- [Excel workbook](Baby_Care_Market_Analysis.xlsx)
+- [Data dictionary](documentation/data_dictionary.md)
+- [Methodology](documentation/methodology.md)
 
-- [Excel Analytical Workbook](Baby_Care_Market_Analysis.xlsx)
-- [Executive Summary Dashboard](images/executive_summary.png)
-- [Interactive Performance Report](images/performance_report.png)
-- [Price-Volume Analysis](images/price_volume_analysis.png)
+---
 
 ## Acknowledgements
 
-The project originated from a Baby Care Product Analysis coursework assignment. The analytical methodology was extended to incorporate Power Query, dynamic reporting, commercial performance analysis, statistical evaluation and executive dashboard design.
+The project originated from a Baby Care Product Analysis coursework assignment. I extended it with Power Query, dynamic reporting, commercial performance analysis, statistical evaluation and an executive dashboard.
