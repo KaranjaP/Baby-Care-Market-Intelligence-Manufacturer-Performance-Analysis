@@ -57,6 +57,16 @@ The project goes beyond a conventional Pivot Table exercise by adding repeatable
 
 Management wants to understand how manufacturers, brands, product attributes, package types and package sizes contribute to commercial performance. The raw data mixes manufacturer-level totals, brand-level totals and individual product records, which makes direct analysis unreliable without preprocessing.
 
+| Tool                    | Techniques and Features                                                              |
+| ----------------------- | ------------------------------------------------------------------------------------ |
+| Microsoft Excel         | Structured Tables, Data Validation, Conditional Formatting                           |
+| Power Query             | Conditional Columns, Fill Down, Data Type Conversion, Text Transformation, Filtering |
+| Excel Pivot Tables      | Grouped Aggregation, Slicers, Filter Context                                         |
+| Excel Functions         | SUMIF, SUMIFS, COUNTIFS, GETPIVOTDATA, IF, IFERROR                                   |
+| Dynamic Array Functions | UNIQUE, SORT, FILTER, SORTBY, HSTACK, CHOOSECOLS, LET, TAKE                          |
+| Statistical Analysis    | CORREL, R-squared, Linear Trendlines, Outlier Sensitivity                            |
+| Data Visualization      | KPI Cards, Bar Charts, Scatter Plots, Executive Dashboard                            |
+
 The solution needed to:
 
 - Monitor revenue, sales volume and average selling price.
