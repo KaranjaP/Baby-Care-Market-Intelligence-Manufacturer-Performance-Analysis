@@ -4,7 +4,7 @@
 
 `Microsoft Excel` `Power Query` `ETL` `Data Cleaning` `Pivot Tables` `GETPIVOTDATA` `Dynamic Arrays` `Business Intelligence` `Statistical Analysis` `Data Visualization` `Dashboarding` `Market Analysis`
 
-**Project type:** Personal learning / portfolio project, extended from a coursework assignment.
+**Project type:** Personal learning / portfolio project
 
 ![Executive Summary Dashboard](images/executive_summary.png)
 
