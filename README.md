@@ -29,7 +29,7 @@ The project extends beyond conventional Excel Pivot Table analysis by incorporat
 | Microsoft Excel         | Structured Tables, Data Validation, Conditional Formatting                           |
 | Power Query             | Conditional Columns, Fill Down, Data Type Conversion, Text Transformation, Filtering |
 | Excel Pivot Tables      | Grouped Aggregation, Slicers, Filter Context                                         |
-| Excel Functions         | SUMIF, SUMIFS, COUNTIFS, GETPIVOTDATA, IF, IFERROR, XLOOKUP                          |
+| Excel Functions         | SUMIF, SUMIFS, COUNTIFS, GETPIVOTDATA, IF, IFERROR                                   |
 | Dynamic Array Functions | UNIQUE, SORT, FILTER, SORTBY, HSTACK, CHOOSECOLS, LET, TAKE                          |
 | Statistical Analysis    | CORREL, R-squared, Linear Trendlines, Outlier Sensitivity                            |
 | Data Visualization      | KPI Cards, Bar Charts, Scatter Plots, Executive Dashboard                            |
