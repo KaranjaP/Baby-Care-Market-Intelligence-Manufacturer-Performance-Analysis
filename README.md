@@ -6,7 +6,7 @@
 
 **Project type:** Personal learning / portfolio project
 
-![Executive Summary Dashboard](images/executive_summary.png)
+![Executive Summary Dashboard](Images/executive_summary.png)
 
 ---
 
@@ -199,7 +199,7 @@ Blank sales values are treated as no recorded sales when totals are calculated. 
 
 ## Interactive Performance Report
 
-![Interactive Performance Report](images/performance_report.png)
+![Interactive Performance Report](Images/performance_report.png)
 
 The manufacturer performance report shows revenue, volume and weighted average selling price for 2022, 2023 and YTD 2024, together with year-on-year growth for each. Four slicers filter the report by:
 
@@ -305,7 +305,7 @@ Six brand names are shared by more than one manufacturer, so selecting one of th
 
 ### F. Price-Volume Relationship
 
-![Price-Volume Relationship](images/price_volume_analysis.png)
+![Price-Volume Relationship](Images/price_volume_analysis.png)
 
 Across the 33 eligible manufacturers:
 
